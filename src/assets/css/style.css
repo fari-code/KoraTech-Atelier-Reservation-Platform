@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Asimovian", sans-serif;
+}
+.title {
+  font-family: 'Poppins', sans-serif;
+}
+
+.text {
+  font-family: 'Inter', sans-serif;
+}
+body {
+  background-color: #3681eb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+section {
+  background-color: #fff;
+  width: 350px;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  animation: anime 1s ease;
+}
+section h2 {
+    justify-content: center;
+    align-items: center;
+  text-align: center;
+  font-size: 2.5rem;
+  margin: 8px 0;
+  padding: 2px 0;
+  color: #3681eb;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+label {
+  display: block;
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #3681eb;
+}
+input {
+  padding: 10px;
+  width: 100%;
+  margin-bottom: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+  outline: #3681eb;
+  transition: border-color 0.3s ease, box-shadow 0.5s ease;
+  position: relative;
+}
+input:focus {
+  border-color: #3681eb;
+  box-shadow: 0 0 5px #3681eb;
+}
+input[type="submit"] {
+  background-color: #3681eb;
+  border: 0;
+  margin: 10px 0;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 400;
+  cursor: pointer;
+  transition: 0.5s ease-out;
+}
+input[type="submit"]:hover {
+  transform: scale(0.9);
+}
+h3 {
+  text-align: center;
+  font-size: 15.5px;
+  font-weight: 700;
+  padding: 8px 0;
+  color: #3681eb;
+}
+.link-google {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #3681eb;
+  border-radius: 4px;
+  padding: 12px;
+  background-color: #fff;
+}
+.link-google a {
+  text-decoration: none;
+  color: #3681eb;
+  font-size: 1.2rem;
+  padding: 2px;
+  font-size: 18px;
+}
+.link-register {
+  text-align: center;
+  text-decoration: none;
+  border: 1px solid #3681eb;
+  border-radius: 4px;
+  padding: 12px;
+  background-color: #3681eb;
+  color: #fff;
+  line-clamp: 1;
+  transition: 0.5s ease-out;
+}
+.link-register:hover {
+  transform: scale(0.9);
+}
+#info{
+  padding: 5px;
+  text-align: center;
+  font-weight: 600;
+}
+/* .user,.pwd{
+  position: relative;
+  display: flex;
+  align-items: center; 
+}*/
+/* i{
+  width: 45px;
+  padding: 11px;
+  border: 1px solid #ccc;
+  margin-left: 8px;
+  position: absolute;
+  left: 0;
+  transform: translateY(-5px);
+} */
+.pwd,.confirm-pwd{
+  position: relative;
+}
+#eye,#eye1{
+  position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 18px;
+    cursor: pointer;
+}
+.fa-eye.active::before{
+  content: "\f070";
+  color:#1a1919 ;
+}
+#pwd::before{
+  content: "\f070";
+  color:#1a1919 ;
+}
+.info,.pass{
+  color: rgb(253, 99, 99);
+  position: relative;
+  left: 15px;
+  
+}
+@keyframes anime {
+  from {
+    transform: translateY(50px);
+  }
+}
