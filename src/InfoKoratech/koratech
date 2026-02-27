@@ -1,0 +1,39 @@
+DROP TABLE IF EXISTS Users ;
+CREATE TABLE Users (id_users_Users INT AUTO_INCREMENT NOT NULL,
+name_Users VARCHAR,
+email_Users VARCHAR,
+phone_Users INT(8),
+date_to_choose_Users DATE,
+number_of_participants_Users INT,
+PRIMARY KEY (id_users_Users)) ENGINE=InnoDB;
+
+DROP TABLE IF EXISTS Atelier ;
+CREATE TABLE Atelier (id_atelier_Atelier INT AUTO_INCREMENT NOT NULL,
+name_atelier_Atelier VARCHAR,
+categorie_atelier_Atelier VARCHAR,
+description_atelier_Atelier VARCHAR,
+nbre_place_Atelier INT,
+instructeur_Atelier VARCHAR,
+time_execution_Atelier TIME,
+date_disponible_Atelier DATE,
+tarif_Atelier DOUBLE,
+PRIMARY KEY (id_atelier_Atelier)) ENGINE=InnoDB;
+
+DROP TABLE IF EXISTS Admin ;
+CREATE TABLE Admin (id_admin_Admin INT AUTO_INCREMENT NOT NULL,
+name_admin_Admin VARCHAR,
+password_Admin VARCHAR,
+email_Admin VARCHAR,
+PRIMARY KEY (id_admin_Admin)) ENGINE=InnoDB;
+
+DROP TABLE IF EXISTS reserver ;
+CREATE TABLE reserver (id_users_Users **NOT FOUND** AUTO_INCREMENT NOT NULL,
+id_atelier_Atelier **NOT FOUND** NOT NULL,
+statut_reserver BOOL,
+created_at_reserver BOOL,
+PRIMARY KEY (id_users_Users,
+ id_atelier_Atelier)) ENGINE=InnoDB;
+
+ALTER TABLE reserver ADD CONSTRAINT FK_reserver_id_users_Users FOREIGN KEY (id_users_Users) REFERENCES Users (id_users_Users);
+
+ALTER TABLE reserver ADD CONSTRAINT FK_reserver_id_atelier_Atelier FOREIGN KEY (id_atelier_Atelier) REFERENCES Atelier (id_atelier_Atelier);

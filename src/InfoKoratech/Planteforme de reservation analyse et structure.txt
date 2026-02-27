@@ -1,0 +1,605 @@
+﻿🎯 Objectif du projet
+
+
+Créer un mini-site web complet où :
+
+
+Les utilisateurs peuvent voir les ateliers et réserver (Un visiteur peut voir les ateliers et réserver sa place).
+
+
+L’administrateur peut gérer les ateliers (CRUD) et voir les réservations (Un admin peut gérer les ateliers et voir les réservations).
+
+
+
+
+🧩 Structure du projet
+1. Côté Utilisateur
+
+
+index.php → Page d’accueil affichant la liste des ateliers depuis la base de données.
+
+
+reservation.php → Formulaire de réservation (nom, prénom, email, atelier choisi).
+
+
+confirmation.php → Message de succès après réservation.
+
+
+2. Côté Admin
+
+
+login.php → Connexion sécurisée de l’administrateur.
+
+
+dashboard.php → Tableau de bord affichant les ateliers et les réservations.
+
+
+ajouter_atelier.php / modifier_atelier.php / supprimer_atelier.php.
+
+
+
+
+⚙️ Technologies à utiliser
+Frontend : HTML, CSS, JS (ou Tailwind CSS)
+Backend : PHP
+Base de données : MySQL
+
+
+Espace admin
+
+
+login.php → page de connexion
+
+
+dashboard.php → résumé (nb ateliers, nb réservations)
+
+
+ateliers.php → CRUD ateliers
+
+
+reservations.php → liste des participants
+
+
+Le design peut être fait avec Tailwind (sidebar, cartes, etc.).
+
+
+
+
+Sécurisation
+
+
+Sessions PHP pour protéger l’espace admin.
+
+
+Validation des champs côté PHP et JS.
+
+
+
+
+Améliorations possibles
+
+
+Envoi d’email de confirmation après réservation.
+
+
+Export CSV des réservations.
+
+
+Pagination et recherche.
+
+
+Interface responsive (déjà facilitée par Tailwind).
+
+
+🧱 2. Architecture du projet
+
+
+Voici les zones fonctionnelles :
+
+
+| Partie            | Pages / Sections                                               | Objectif                             |
+| ----------------- | -------------------------------------------------------------- | ------------------------------------ |
+| 🧍‍♂️ Utilisateur    | Accueil, réservation, confirmation                             | Découvrir les ateliers et réserver   |
+| 🔐 Admin          | Login, tableau de bord, gestion ateliers, gestion réservations | Gérer le contenu et les participants |
+| ⚙️ Backend        | Base de données MySQL + scripts PHP                            | Stockage, logique et sécurité        |
+
+
+
+
+🗃️ 4. Base de données (conceptualisation)
+📊 Schéma simplifié:
+
+
+[ATELIERS]
+id
+titre
+description
+date_atelier
+capacite
+
+
+[RESERVATIONS]
+id
+nom
+prenom
+email
+id_atelier (clé étrangère)
+
+
+[ADMIN]
+id
+username
+password (haché)
+
+
+🧠 5. Logique de fonctionnement:
+
+
+| Étape | Action                                       | Résultat                                                 |
+| ----- | -------------------------------------------- | -------------------------------------------------------- |
+| 1️⃣   | L’utilisateur visite la page d’accueil       | Liste des ateliers affichée depuis la BDD                |
+| 2️⃣   | Il clique sur “Réserver”                     | Formulaire de réservation pré-rempli                     |
+| 3️⃣   | Il valide                                    | Données envoyées → stockées dans la table `reservations` |
+| 4️⃣   | L’admin se connecte                          | Accès au dashboard                                       |
+| 5️⃣   | L’admin ajoute/modifie/supprime des ateliers | Mise à jour de la table `ateliers`                       |
+| 6️⃣   | L’admin consulte les réservations            | Données de la table `reservations` affichées             |
+
+
+
+
+🧰 6. Design avec Tailwind CSS
+
+
+Style à viser :
+
+
+Couleurs principales : blue-600, gray-100, white
+
+
+Typographie : font-sans, font-semibold
+
+
+Boutons : arrondis (rounded-xl), hover (hover:bg-blue-700)
+
+
+Cartes : shadow-md, p-4, bg-white
+
+
+🎨 Exemple d’ambiance visuelle :
+
+
+Fond global : gris clair (bg-gray-50)
+
+
+Cartes d’ateliers : blanches avec ombres
+
+
+Boutons bleus
+
+
+Dashboard admin : fond blanc + sidebar sombre (bg-gray-900)
+
+
+
+
+🔒 7. Sécurité & amélioration
+
+
+Utiliser des sessions pour la connexion admin.
+
+
+Hacher les mots de passe avec password_hash().
+
+
+Vérifier les entrées utilisateurs (validation front + back).
+
+
+Ajouter un message de succès ou d’erreur pour chaque action.
+
+
+Possibilité future : envoi d’un email de confirmation.
+
+
+
+
+🚀 8. Étapes pour développement
+
+
+Crée la base de données MySQL selon le schéma ci-dessus.
+
+
+Dessine ta maquette visuelle (Figma ou papier) en suivant la structure.
+
+
+Crée les pages HTML avec Tailwind (structure vide d’abord).
+
+
+Connecte progressivement au PHP et à MySQL.
+
+
+Termine avec la partie admin + sécurité.
+
+
+
+
+
+
+
+
+Architecture 
+
+
+
+
+koratech/
+│
+├── public/
+│   ├── index.php
+│   ├── ateliers.php
+│   ├── reserver.php
+│   ├── login.php
+│   ├── register.php
+│   └── dashboard.php
+│
+├── assets/
+│   ├── css/
+│   │   └── tailwind.css
+│   ├── js/
+│   │   └── main.js
+│   └── images/
+│       └── logo.png
+│
+├── includes/
+│   ├── header.php
+│   ├── footer.php
+│   ├── navbar.php
+│   └── auth.php
+│
+├── config/
+│   └── database.php
+│
+├── controllers/
+│   ├── AuthController.php
+│   ├── AtelierController.php
+│   └── ReservationController.php
+│
+├── models/
+│   ├── User.php
+│   ├── Atelier.php
+│   └── Reservation.php
+│
+├── admin/
+│   ├── index.php
+│   ├── create-atelier.php
+│   └── reservations.php
+│
+└── database/
+    └── koratech.sql
+
+
+
+
+<link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="shortcut icon" href="/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+
+
+
+
+POSITIONNEMENT
+
+Plateforme professionnelle de réservation et de formation aux ateliers technologiques :
+
+Développement web & mobile
+
+Design
+
+Cybersécurité
+
+IA
+
+Robotique
+
+Public : étudiants + débutants ambitieux
+
+
+SLOGANS (au choix)
+
+KoraTech — Le savoir technologique en action ⭐ (recommandé)
+
+KoraTech — Apprendre, créer, innover
+
+KoraTech — Façonner les talents tech de demain
+
+KoraTech — La tech qui forme l’avenir
+
+KoraTech — Connecter le talent à la technologie
+
+
+
+🎨 IDENTITÉ VISUELLE
+🎨 Palette de couleurs (Bleu roi → Bleu marine)
+
+Couleur principale
+
+Bleu roi : #1E40AF
+→ confiance, technologie, sérieux
+
+Couleur secondaire
+
+Bleu marine : #020617
+→ professionnalisme, profondeur
+
+Accent
+
+Bleu clair : #3B82F6
+→ énergie, interaction (boutons, hover)
+
+Neutres
+
+Blanc : #FFFFFF
+
+Gris clair : #F1F5F9
+
+👉 Parfait pour une plateforme tech moderne.
+
+
+
+
+STRUCTURE DE BASE DE DONNÉES (MySQL)
+🧑 users
+
+id
+
+nom
+
+email
+
+password
+
+role (user/admin)
+
+created_at
+
+🧪 ateliers
+
+id
+
+titre
+
+categorie
+
+description
+
+niveau
+
+prix
+
+places
+
+date_atelier
+
+created_at
+
+📅 reservations
+
+id
+
+user_id
+
+atelier_id
+
+statut
+
+created_at
+
+
+
+Categories
+
+
+Développement Web
+
+Mobile
+
+IA
+
+Cybersécurité
+
+Design
+
+
+
+CYBERSÉCURITÉ
+
+Introduction à la cybersécurité
+
+Types d’attaques informatiques
+
+Sécurité des applications web
+
+Ethical Hacking (initiation)
+
+Tests d’intrusion basiques
+
+Sécurité réseau
+
+Protection des données
+
+Analyse de vulnérabilités
+
+
+
+🤖 INTELLIGENCE ARTIFICIELLE
+
+Introduction à l’IA
+
+Machine Learning pour débutants
+
+Python pour l’IA
+
+Création de chatbot IA
+
+Automatisation avec IA
+
+Vision par ordinateur
+
+Traitement du langage naturel (NLP)
+
+IA générative (images, textes, voix)
+
+
+
+
+📱 DÉVELOPPEMENT MOBILE
+
+Introduction au développement mobile
+
+Flutter pour débutants
+
+React Native pour débutants
+
+Android (Java/Kotlin)
+
+Création d’app mobile complète
+
+Firebase pour mobile
+
+Publication sur Play Store
+
+
+
+
+💻 DÉVELOPPEMENT WEB
+
+HTML & CSS pour débutants
+
+Flexbox & Grid en pratique
+
+JavaScript pour débutants
+
+JavaScript avancé
+
+Création de site web responsive
+
+PHP & MySQL pour débutants
+
+Création d’une application web complète
+
+Introduction à React.js
+
+API REST avec PHP ou Node.js
+
+Authentification & Sécurité web
+
+
+
+
+🎨 DESIGN & UI/UX
+
+Introduction au design graphique
+
+Création de logos avec Photoshop / Illustrator
+
+UI Design avec Figma
+
+UX Design : recherche utilisateur & wireframes
+
+Design de landing pages modernes
+
+Design mobile (Android & iOS)
+
+Prototypage interactif avec Figma
+
+Design system & composants
+
+
+
+
+3️⃣ Adapter les cartes d’ateliers (exemples concrets)
+🔹 Exemple 1 — Développement Web
+
+Titre
+
+Développement Web – HTML, CSS & JavaScript
+
+Catégorie
+
+Développement Web
+
+Description
+
+Apprenez à créer des sites web modernes et responsives avec HTML, CSS et JavaScript. Projet pratique inclus.
+
+Infos
+
+👨‍🏫 Formateur : Farid Dossa
+
+⏱️ Durée : 180 minutes
+
+📍 En ligne / Salle Tech Hub
+
+📅 3 sessions disponibles
+
+Prix
+
+40€
+
+🔹 Exemple 2 — IA
+
+Titre
+
+Introduction à l’Intelligence Artificielle
+
+Catégorie
+
+Intelligence Artificielle
+
+Description
+
+Comprendre les bases de l’IA, du machine learning et créer un premier modèle simple sans prérequis avancé.
+
+Places
+
+5 places
+
+🔹 Exemple 3 — Cybersécurité
+
+Titre
+
+Cybersécurité : Attaques & Défenses
+
+Catégorie
+
+Cybersécurité
+
+Description
+
+Découvrez les failles courantes, les attaques réelles et comment sécuriser une application web.
+
+
+
+
+1️⃣ Ce que tu peux garder tel quel (très important)
+
+👉 Ne change pas :
+
+La grille de cartes (cards)
+
+Le bouton Réserver
+
+Le système de filtres (recherche + catégories)
+
+Les badges X places
+
+La structure info (formateur, durée, lieu, dates, prix)
+
+👉 C’est exactement ce qu’on retrouve sur des plateformes comme :
+
+OpenClassrooms (catalogue)
+
+Udemy Business
+
+Eventbrite (workshops)

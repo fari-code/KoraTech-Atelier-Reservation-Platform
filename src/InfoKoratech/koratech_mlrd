@@ -1,0 +1,5 @@
+# Modèle créé le : Mon Feb 09 14:31:04 WAT 2026 
+Users (id_users_Users, name_Users, email_Users, phone_Users, date_to_choose_Users, number_of_participants_Users) 
+Atelier (id_atelier_Atelier, name_atelier_Atelier, categorie_atelier_Atelier, description_atelier_Atelier, nbre_place_Atelier, instructeur_Atelier, time_execution_Atelier, date_disponible_Atelier, tarif_Atelier) 
+Admin (id_admin_Admin, name_admin_Admin, password_Admin, email_Admin) 
+reserver (id_users_Users, id_atelier_Atelier, statut_reserver, created_at_reserver) 

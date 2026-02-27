@@ -1,0 +1,211 @@
+[
+    {
+        "id_atelier":1,
+        "name_atelier":"HTML & CSS pour débutants",
+        "categorie_atelier":"DÉVELOPPEMENT WEB",
+        "description_atelier":"Apprenez les bases du développement web avec HTML5 et CSS3 pour créer vos premières pages web responsive et modernes.",
+        "nbre_place_Atelier":5,
+        "instructeur_Atelier":"Sophie Martin",
+        "time_execution_Atelier":120,
+        "date_disponible_Atelier":3,
+        "tarif_Atelier":15000,
+        "image":"https://i.pinimg.com/1200x/35/fc/ea/35fceacca2ec045911c1ccf1087015a0.jpg",
+         "lieu_Atelier": "Salle 101 - Espace Numérique, Dakar"
+
+    },
+    {
+        "id_atelier":2,
+        "name_atelier":"JavaScript pour débutants",
+        "categorie_atelier":"DÉVELOPPEMENT WEB",
+        "description_atelier":"Initiez-vous à JavaScript et apprenez à rendre vos pages web interactives.",
+        "nbre_place_Atelier":3,
+        "instructeur_Atelier":"Marc Tchibozo",
+        "time_execution_Atelier":160,
+        "date_disponible_Atelier":2,
+        "tarif_Atelier":10000,
+        "image":"https://i.pinimg.com/1200x/68/d9/1a/68d91a4a0c40857674fbd3a22b9f0b03.jpg",
+        "lieu_Atelier": "Salle 203 - Centre de Formation Numérique"
+
+    },
+    {
+        "id_atelier":3,
+        "name_atelier":"Introduction à React.js",
+        "categorie_atelier":"DÉVELOPPEMENT WEB",
+        "description_atelier":"Découvrez React.js, la bibliothèque JavaScript populaire pour créer des interfaces utilisateur dynamiques et performantes.",
+        "nbre_place_Atelier":6,
+        "instructeur_Atelier":"Léa Moreau",
+        "time_execution_Atelier":120,
+        "date_disponible_Atelier":1,
+        "tarif_Atelier":12000,
+        "image":"https://i.pinimg.com/1200x/de/df/92/dedf92fb2fa25ffa3d31d72b796f13d3.jpg",
+        "lieu_Atelier": "Amphi A - Pôle Numérique"
+
+    },
+    {
+        "id_atelier":4,
+        "name_atelier":"Création de logos avec Photoshop / Illustrator",
+        "categorie_atelier":"DESIGN & UI/UX",
+        "description_atelier":"Apprenez à concevoir des logos professionnels avec les outils Adobe.",
+        "nbre_place_Atelier":2,
+        "instructeur_Atelier":"Sarah Alexandre",
+        "time_execution_Atelier":250,
+        "date_disponible_Atelier":3,
+        "tarif_Atelier":12000,
+        "image":"https://i.pinimg.com/736x/72/58/dc/7258dcee2192bf0ae3f4de5d3c72a4e7.jpg",
+        "lieu_Atelier": "Atelier Design - La Fabrique Créative"
+
+    },
+    {
+        "id_atelier":5,
+        "name_atelier":"UI Design avec Figma",
+        "categorie_atelier":"DESIGN & UI/UX",
+        "description_atelier":"Créez des interfaces modernes et intuitives avec Figma.",
+        "nbre_place_Atelier":2,
+        "instructeur_Atelier":"Linda Agossou",
+        "time_execution_Atelier":150,
+        "date_disponible_Atelier":1,
+        "tarif_Atelier":13000,
+        "image":"https://i.pinimg.com/1200x/47/b1/e0/47b1e070d84d50f5de76cdf3b20f9c1c.jpg",
+        "lieu_Atelier": "Salle Design - Hub Créatif"
+
+    },
+    {
+        "id_atelier":6,
+        "name_atelier":"Design de landing pages modernes",
+        "categorie_atelier":"DESIGN & UI/UX",
+        "description_atelier":"Apprenez à concevoir des landing pages efficaces orientées conversion.",
+        "nbre_place_Atelier":1,
+        "instructeur_Atelier":"Julie Lefebvre",
+        "time_execution_Atelier":120,
+        "date_disponible_Atelier":3,
+        "tarif_Atelier":15000,
+        "image":"https://i.pinimg.com/1200x/bd/0b/bf/bd0bbf74f1f7f49b75fdda9a54b11c4b.jpg",
+        "lieu_Atelier": "Espace Créatif - La Fabrique"
+
+    },
+    {
+        "id_atelier":7,
+        "name_atelier":"Machine Learning pour débutants",
+        "categorie_atelier":"INTELLIGENCE ARTIFICIELLE",
+        "description_atelier":"Comprenez les bases du Machine Learning et ses applications pratiques.",
+        "nbre_place_Atelier":2,
+        "instructeur_Atelier":"Dr. Marc Laurent",
+        "time_execution_Atelier":140,
+        "date_disponible_Atelier":3,
+        "tarif_Atelier":10000,
+        "image":"https://i.pinimg.com/736x/2d/b9/63/2db9639031d80732c126307a6a02f9cf.jpg",
+        "lieu_Atelier": "Salle IA - Institut Tech"
+
+    },
+    {
+        "id_atelier":8,
+        "name_atelier":"Création de chatbot IA",
+        "categorie_atelier":"INTELLIGENCE ARTIFICIELLE",
+        "description_atelier":"Apprenez à créer des chatbots intelligents pour sites et messageries.",
+        "nbre_place_Atelier":3,
+        "instructeur_Atelier":"Nicolas Bernard",
+        "time_execution_Atelier":140,
+        "date_disponible_Atelier":2,
+        "tarif_Atelier":11000,
+        "image":"https://i.pinimg.com/736x/ce/a8/77/cea87721f78f58179112bae31c6bc8b3.jpg",
+        "lieu_Atelier": "Labo Innovation - Cité du Numérique"
+
+    },
+    {
+        "id_atelier":9,
+        "name_atelier":"Python pour l’IA",
+        "categorie_atelier":"INTELLIGENCE ARTIFICIELLE",
+        "description_atelier":"Maîtrisez Python pour développer des projets en intelligence artificielle.",
+        "nbre_place_Atelier":2,
+        "instructeur_Atelier":"Mohamed Diallo",
+        "time_execution_Atelier":190,
+        "date_disponible_Atelier":1,
+        "tarif_Atelier":12000,
+        "image":"https://i.pinimg.com/736x/ca/40/56/ca40564f2fdc899efd36b52b46663db3.jpg",
+        "lieu_Atelier": "Salle Python - Data Center"
+
+    },
+    {
+        "id_atelier":10,
+        "name_atelier":"Sécurité des applications web",
+        "categorie_atelier":"CYBERSÉCURITÉ",
+        "description_atelier":"Découvrez les failles courantes et sécurisez vos applications web.",
+        "nbre_place_Atelier":4,
+        "instructeur_Atelier":"Eric Lawson",
+        "time_execution_Atelier":190,
+        "date_disponible_Atelier":2,
+        "tarif_Atelier":12000,
+        "image":"https://i.pinimg.com/1200x/e8/81/eb/e881ebecc25faffde6b88c550c82dbd9.jpg",
+        "lieu_Atelier": "Salle Cyber - Centre de Sécurité"
+        
+
+
+    },
+    {
+        "id_atelier":11,
+        "name_atelier":"Ethical Hacking",
+        "categorie_atelier":"CYBERSÉCURITÉ",
+        "description_atelier":"Introduction au hacking éthique et aux tests d’intrusion.",
+        "nbre_place_Atelier":4,
+        "instructeur_Atelier":"Karim Alami",
+        "time_execution_Atelier":230,
+        "date_disponible_Atelier":3,
+        "tarif_Atelier":11000,
+        "image":"https://i.pinimg.com/736x/d7/b5/08/d7b508615558373f09e50a5b63b3782f.jpg",
+        "lieu_Atelier": "Salle Réseaux - Tech Hub"
+
+    },
+    {
+       "id_atelier":12,
+        "name_atelier":"Sécurité réseau",
+        "categorie_atelier":"CYBERSÉCURITÉ",
+        "description_atelier":"Apprenez à sécuriser les réseaux informatiques et les infrastructures.",
+        "nbre_place_Atelier":5,
+        "instructeur_Atelier":"David Sanchez",
+        "time_execution_Atelier":150,
+        "date_disponible_Atelier":1,
+        "tarif_Atelier":10000,
+        "image":"https://i.pinimg.com/1200x/c5/59/68/c5596825fb56fa48692e4fd8117336e3.jpg",
+        "lieu_Atelier": "Labo Sécurité - Cyber Park"
+    },
+    {
+       "id_atelier":13,
+        "name_atelier":"Flutter pour débutants",
+        "categorie_atelier":"DÉVELOPPEMENT MOBILE",
+        "description_atelier":"Créez des applications mobiles multiplateformes avec Flutter.",
+        "nbre_place_Atelier":2,
+        "instructeur_Atelier":"Ismael Traoré",
+        "time_execution_Atelier":120,
+        "date_disponible_Atelier":3,
+        "tarif_Atelier":12000 ,
+        "image":"https://i.pinimg.com/736x/92/4b/21/924b21ba76c237d599b86aa920fab085.jpg",
+        "lieu_Atelier": "Salle Mobile - Dev Center"
+    },
+    {
+       "id_atelier":14,
+        "name_atelier":"Firebase pour mobile",
+        "categorie_atelier":"DÉVELOPPEMENT MOBILE",
+        "description_atelier":"Utilisez Firebase pour l’authentification, la base de données et le cloud.",
+        "nbre_place_Atelier":3,
+        "instructeur_Atelier":"Nadine Kouadio",
+        "time_execution_Atelier":140,
+        "date_disponible_Atelier":1,
+        "tarif_Atelier":12000,
+        "image":"https://i.pinimg.com/736x/97/00/7d/97007d7de4b27c65fed053800dd36ab5.jpg",
+        "lieu_Atelier": "Espace Dev - Pôle Numérique"   
+    },
+    {
+     "id_atelier":15,
+        "name_atelier":"Android (Java/Kotlin)",
+        "categorie_atelier":"DÉVELOPPEMENT MOBILE",
+        "description_atelier":"Développez des applications Android natives avec Java et Kotlin.",
+        "nbre_place_Atelier":5,
+        "instructeur_Atelier":"Sébastien Michel",
+        "time_execution_Atelier":240,
+        "date_disponible_Atelier":2,
+        "tarif_Atelier":15000,
+        "image":"https://i.pinimg.com/1200x/38/1c/71/381c71df6698e90df49727a8e6272375.jpg",
+        "lieu_Atelier": "Labo Android - Tech Academy, Dakar"
+    }
+
+]
