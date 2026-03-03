@@ -73,7 +73,7 @@ function addElement(data) {
         <!-- Prix et bouton -->
         <div class="flex items-center justify-between mt-auto">
           <span class="text-3xl font-bold text text-slate-900">${tarif_Atelier}$</span>
-          <button class="bg-blue-600 text hover:bg-blue-700 text-white px-4 py-2 rounded-lg cursor-pointer font-medium popupButton transition">
+          <button class="bg-blue-600 text animate-pulse hover:bg-blue-700 text-white px-4 py-2 rounded-lg cursor-pointer font-medium popupButton transition">
             <i class="fa-solid fa-calendar-check"></i> Reserver
           </button>
         </div>
